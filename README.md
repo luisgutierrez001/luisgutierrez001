@@ -54,7 +54,7 @@
 <div style="background: rgba(22, 27, 34, 0.6); border: 1px solid #30363d; border-radius: 16px; padding: 24px;">
   <h2 style="color: #58a6ff; margin-top: 0;">🚀 Featured Projects</h2>
   <p style="color: #8b949e; font-size: 14px; margin-bottom: 20px;">
-    Here are a few selected projects that showcase my experience building full-stack web solutions. For a deeper look, check out my <a href="https://tu-portafolio.com" style="color: #58a6ff;">Portfolio</a> or <a href="https://linkedin.com/in/tu-linkedin" style="color: #58a6ff;">LinkedIn</a>.
+    Here are a few selected projects that showcase my experience building full-stack web solutions. For a deeper look, check out my <a href="https://portfolio-luis-eduardo-gutierrez-ar.vercel.app/" style="color: #58a6ff;">Portfolio</a> or <a href="https://www.linkedin.com/in/eduardoguti%C3%A9rreza/" style="color: #58a6ff;">LinkedIn</a>.
   </p>
 
   <table width="100%" style="border-collapse: separate; border-spacing: 0 10px;">
@@ -66,7 +66,7 @@
         Full-stack administrative module featuring employee records, asset tracking, permissions management, and facial recognition integration[cite: 1].
       </td>
       <td align="center" style="padding: 14px; border: 1px solid #30363d; border-radius: 0 8px 8px 0; width: 20%;">
-       <!-- <a href="https://tu-portafolio.com" target="_blank" style="background: #21262d; border: 1px solid #30363d; color: #c9d1d9; padding: 6px 12px; border-radius: 6px; text-decoration: none; font-size: 12px; font-weight: bold;">View Details</a> -->
+       <!-- <a href="https://proyect" target="_blank" style="background: #21262d; border: 1px solid #30363d; color: #c9d1d9; padding: 6px 12px; border-radius: 6px; text-decoration: none; font-size: 12px; font-weight: bold;">View Details</a> -->
       </td>
     </tr>
     <tr style="background: #0d1117;">
@@ -77,7 +77,7 @@
         Development of responsive web interfaces and optimized navigation structures to elevate digital presence and client usability[cite: 1].
       </td>
       <td align="center" style="padding: 14px; border: 1px solid #30363d; border-radius: 0 8px 8px 0;">
-       <!-- <a href="https://tu-portafolio.com" target="_blank" style="background: #21262d; border: 1px solid #30363d; color: #c9d1d9; padding: 6px 12px; border-radius: 6px; text-decoration: none; font-size: 12px; font-weight: bold;">View Details</a> -->
+       <!-- <a href="https://proyect" target="_blank" style="background: #21262d; border: 1px solid #30363d; color: #c9d1d9; padding: 6px 12px; border-radius: 6px; text-decoration: none; font-size: 12px; font-weight: bold;">View Details</a> -->
       </td>
     </tr>
     <tr style="background: #0d1117;">
@@ -88,7 +88,7 @@
         Gamified personal metrics tracking mobile application integrating video game-style status screens, streak tracking, and leveling systems.
       </td>
       <td align="center" style="padding: 14px; border: 1px solid #30363d; border-radius: 0 8px 8px 0;">
-        <!-- <a href="https://github.com/tu-usuario/proyecto-stats-user" target="_blank" style="background: #21262d; border: 1px solid #30363d; color: #c9d1d9; padding: 6px 12px; border-radius: 6px; text-decoration: none; font-size: 12px; font-weight: bold;">GitHub Repo</a> -->
+        <!-- <a href="https://github.com/proyect" target="_blank" style="background: #21262d; border: 1px solid #30363d; color: #c9d1d9; padding: 6px 12px; border-radius: 6px; text-decoration: none; font-size: 12px; font-weight: bold;">GitHub Repo</a> -->
       </td>
     </tr>
   </table>
